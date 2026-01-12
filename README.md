@@ -1,4 +1,4 @@
-# 🚀 CPP-STUFF  
+# 🚀 CPP-Mini-Projects 
 
 > **A collection of my C++ mini-projects** — from fun games 🎮 to useful tools 🛠, all coded with ❤️.  
 
